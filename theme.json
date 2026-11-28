@@ -1,0 +1,13 @@
+{
+  "id": "zen-context-menu-motion",
+  "name": "Context Menu Motion (Test)",
+  "description": "Experimental JavaScript entrance animation for the page context menu in Zen Browser.",
+  "author": "Custom",
+  "version": "1.0.0",
+  "scripts": {
+    "context-menu-motion.uc.js": {
+      "include": ["chrome://browser/content/browser.xhtml"]
+    }
+  },
+  "fork": ["zen"]
+}
